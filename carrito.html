@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tu pedido en Dogos Julio's - Envía tu carrito por WhatsApp">
+  <title>Tu Pedido | Dogos Julio's</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface-container text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- CONTEXTUAL HEADER -->
+  <header class="sticky top-0 z-40 bg-dark-surface text-on-dark-surface border-b border-dark-surface-elevated">
+    <div class="max-w-2xl mx-auto px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="index.html" aria-label="Volver al menú" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-elevated text-amarillo-mostaza transition-transform duration-state-change ease-state-change active:scale-95">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <h1 class="font-title text-title-lg text-amarillo-mostaza tracking-wider">TU PEDIDO</h1>
+
+      <button id="clear-cart-btn" type="button" aria-label="Vaciar carrito" title="Vaciar carrito" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-elevated text-on-dark-muted transition-transform duration-state-change ease-state-change hover:text-amarillo-mostaza active:scale-95">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">delete_outline</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-2xl w-full mx-auto px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- CART ITEMS LIST -->
+    <section aria-label="Productos en tu pedido" class="flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-on-surface">RESUMEN DEL PEDIDO</h2>
+        <span id="item-count-badge" class="inline-flex items-center rounded-full bg-primary-container text-on-primary-container px-gutter-md py-gutter-xs font-label text-label-md tabular-nums">0 productos</span>
+      </div>
+
+      <div id="cart-items-container" class="flex flex-col gap-gutter-sm"></div>
+
+      <div id="empty-cart-state" class="hidden flex-col items-center text-center bg-surface rounded-lg border border-outline-variant p-gutter-xl gap-gutter-md">
+        <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_bag</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-on-surface">Tu carrito está vacío</h3>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            Agrega hamburguesas, hot dogs, tortas o bebidas del menú para enviar tu pedido por WhatsApp.
+          </p>
+        </div>
+        <a href="index.html" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-md shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">restaurant_menu</span>
+          <span>Explorar el menú</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- DELIVERY / PICKUP & NOTES -->
+    <section id="order-details-section" class="flex flex-col gap-gutter-md bg-surface rounded-lg border border-outline-variant p-gutter-md shadow-sm">
+      <h2 class="font-title text-title-lg text-on-surface">Datos de entrega</h2>
+
+      <div class="grid grid-cols-2 gap-gutter-sm" role="radiogroup" aria-label="Tipo de entrega">
+        <button type="button" data-delivery="Recoger en sucursal" aria-checked="true" role="radio" class="delivery-btn flex items-center justify-center gap-gutter-xs rounded-lg bg-primary-container border-2 border-primary p-gutter-sm font-label text-label-md text-on-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">storefront</span>
+          <span>Recoger</span>
+        </button>
+        <button type="button" data-delivery="Envío a domicilio" aria-checked="false" role="radio" class="delivery-btn flex items-center justify-center gap-gutter-xs rounded-lg bg-surface border border-outline-variant p-gutter-sm font-label text-label-md text-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">two_wheeler</span>
+          <span>A domicilio</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="customer-name" class="font-label text-label-md text-on-surface">Tu nombre</label>
+        <input id="customer-name" type="text" placeholder="Ej. Carlos Ramírez" class="w-full rounded-lg border border-outline-variant bg-surface-container px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <label id="notes-label" for="order-notes" class="font-label text-label-md text-on-surface">Notas (opcional)</label>
+        <textarea id="order-notes" rows="2" placeholder="Sin cebolla, salsa aparte o ingredientes de tu torta combinada / ensalada" class="w-full rounded-lg border border-outline-variant bg-surface-container px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-0"></textarea>
+        <p id="address-warning" class="hidden font-label text-label-sm text-rojo-intenso-dark">Por favor escribe tu dirección y referencias para el envío a domicilio.</p>
+      </div>
+    </section>
+
+    <!-- TOTAL & WHATSAPP CTA -->
+    <section id="checkout-summary" class="flex flex-col gap-gutter-md bg-surface rounded-lg border border-outline-variant p-gutter-md shadow-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="font-body text-body-md text-on-surface-variant">Total estimado</span>
+        <span id="order-total" class="font-headline text-headline-md text-on-surface tabular-nums">$0</span>
+      </div>
+
+      <a id="whatsapp-send-btn" href="https://wa.me/523310433443" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-secondary text-on-secondary px-gutter-md py-gutter-md font-label text-label-md shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 active:scale-95">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+        <span id="whatsapp-btn-label" class="tabular-nums">Enviar por WhatsApp • $0</span>
+      </a>
+
+      <a href="index.html" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 active:scale-95">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+        <span>Agregar más platillos</span>
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-surface text-on-dark-surface py-gutter-lg mt-auto">
+    <div class="max-w-2xl mx-auto px-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+      <div class="font-display text-headline-lg-mobile text-amarillo-mostaza">DOGOS JULIO'S</div>
+      <p class="font-body text-body-md text-on-dark-muted">Pedidos directos al 33 1043 3443 • Tonalá Centro</p>
+    </div>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script>
+    (function () {
+      const { WHATSAPP_NUMBER, readCart, saveCart, escapeHtml } = window.DogosMenu;
+
+      let cart = readCart();
+      let deliveryType = 'Recoger en sucursal';
+
+      const container = document.getElementById('cart-items-container');
+      const emptyState = document.getElementById('empty-cart-state');
+      const detailsSection = document.getElementById('order-details-section');
+      const checkoutSummary = document.getElementById('checkout-summary');
+      const countBadge = document.getElementById('item-count-badge');
+      const totalEl = document.getElementById('order-total');
+      const waBtn = document.getElementById('whatsapp-send-btn');
+      const waLabel = document.getElementById('whatsapp-btn-label');
+      const nameInput = document.getElementById('customer-name');
+      const notesInput = document.getElementById('order-notes');
+      const notesLabel = document.getElementById('notes-label');
+      const addressWarning = document.getElementById('address-warning');
+
+      function updateWhatsAppLink(total) {
+        const lines = ["Hola Dogos Julio's, este es mi pedido:"];
+        cart.forEach((item) => {
+          const sub = item.price * item.qty;
+          const opt = item.option ? ` (${item.option})` : '';
+          lines.push(`• ${item.qty}x ${item.name}${opt} - $${sub}`);
+        });
+        lines.push(`Total: $${total}`);
+        lines.push(`Entrega: ${deliveryType}`);
+        const cname = nameInput.value.trim();
+        if (cname) lines.push(`Nombre: ${cname}`);
+        const notes = notesInput.value.trim();
+        if (notes) {
+          lines.push(deliveryType === 'Envío a domicilio' ? `Dirección / Notas: ${notes}` : `Notas: ${notes}`);
+        }
+        waBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      }
+
+      function renderCart() {
+        container.innerHTML = '';
+        const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+        const total = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+
+        countBadge.textContent = totalQty === 1 ? '1 producto' : `${totalQty} productos`;
+        totalEl.textContent = `$${total}`;
+        waLabel.textContent = `Enviar por WhatsApp • $${total}`;
+
+        if (cart.length === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+          detailsSection.classList.add('hidden');
+          checkoutSummary.classList.add('hidden');
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+        detailsSection.classList.remove('hidden');
+        checkoutSummary.classList.remove('hidden');
+
+        cart.forEach((item, idx) => {
+          const card = document.createElement('article');
+          card.className = 'flex items-stretch bg-surface rounded-lg border border-outline-variant overflow-hidden shadow-sm';
+          card.innerHTML = `
+            <div class="w-24 sm:w-28 shrink-0 bg-surface-container-high">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col flex-1 justify-between p-gutter-md gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface">${escapeHtml(item.name)}</h3>
+                  ${item.option ? `<p class="font-body text-body-md text-on-surface-variant">${escapeHtml(item.option)}</p>` : ''}
+                </div>
+                <span class="inline-flex items-center rounded-full bg-negro text-amarillo-mostaza px-gutter-sm py-gutter-xs font-label text-label-md tabular-nums shrink-0">$${item.price * item.qty}</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <div class="inline-flex items-center rounded-full bg-surface-container border border-outline-variant p-gutter-xs gap-gutter-xs">
+                  <button type="button" data-action="minus" data-index="${idx}" aria-label="Quitar uno" class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface text-on-surface">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">remove</span>
+                  </button>
+                  <span class="font-label text-label-md text-on-surface tabular-nums w-5 text-center">${item.qty}</span>
+                  <button type="button" data-action="plus" data-index="${idx}" aria-label="Agregar uno" class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                  </button>
+                </div>
+                <button type="button" data-action="remove" data-index="${idx}" aria-label="Eliminar producto" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-rojo-intenso-dark">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>
+                  <span>Quitar</span>
+                </button>
+              </div>
+            </div>
+          `;
+          container.appendChild(card);
+        });
+
+        updateWhatsAppLink(total);
+      }
+
+      container.addEventListener('click', (event) => {
+        const btn = event.target.closest('button[data-action]');
+        if (!btn) return;
+        const idx = Number(btn.dataset.index);
+        const action = btn.dataset.action;
+        if (!cart[idx]) return;
+
+        if (action === 'plus') {
+          cart[idx].qty = Math.min(99, cart[idx].qty + 1);
+        } else if (action === 'minus') {
+          if (cart[idx].qty > 1) cart[idx].qty -= 1;
+          else cart.splice(idx, 1);
+        } else if (action === 'remove') {
+          cart.splice(idx, 1);
+        }
+        saveCart(cart);
+        renderCart();
+      });
+
+      document.getElementById('clear-cart-btn').addEventListener('click', () => {
+        cart = [];
+        saveCart(cart);
+        renderCart();
+      });
+
+      document.querySelectorAll('.delivery-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          deliveryType = btn.dataset.delivery;
+          document.querySelectorAll('.delivery-btn').forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-checked', active ? 'true' : 'false');
+            b.classList.toggle('bg-primary-container', active);
+            b.classList.toggle('border-2', active);
+            b.classList.toggle('border-primary', active);
+            b.classList.toggle('text-on-primary-container', active);
+            b.classList.toggle('bg-surface', !active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-outline-variant', !active);
+            b.classList.toggle('text-on-surface', !active);
+          });
+
+          if (deliveryType === 'Envío a domicilio') {
+            notesLabel.textContent = 'Dirección de entrega y notas *';
+            notesInput.placeholder = 'Calle, número, colonia, referencias y notas (ej. sin cebolla)';
+          } else {
+            notesLabel.textContent = 'Notas (opcional)';
+            notesInput.placeholder = 'Sin cebolla, salsa aparte o ingredientes de tu torta combinada / ensalada';
+            addressWarning.classList.add('hidden');
+          }
+
+          const total = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+          updateWhatsAppLink(total);
+        });
+      });
+
+      waBtn.addEventListener('click', (event) => {
+        if (deliveryType === 'Envío a domicilio' && !notesInput.value.trim()) {
+          event.preventDefault();
+          addressWarning.classList.remove('hidden');
+          notesInput.focus();
+        }
+      });
+
+      nameInput.addEventListener('input', () => {
+        const total = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+        updateWhatsAppLink(total);
+      });
+
+      notesInput.addEventListener('input', () => {
+        if (notesInput.value.trim()) addressWarning.classList.add('hidden');
+        const total = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+        updateWhatsAppLink(total);
+      });
+
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
+
