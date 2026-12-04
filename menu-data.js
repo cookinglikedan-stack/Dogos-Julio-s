@@ -88,8 +88,8 @@
         { icon: 'restaurant', label: 'Aderezo especial' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$105', subtitle: 'Solo hamburguesa Sencilla', price: 105, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$137 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 137, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$109', subtitle: 'Solo hamburguesa Sencilla', price: 109, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$141 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 141, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -108,8 +108,8 @@
         { icon: 'restaurant', label: 'Vegetales frescos' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$105', subtitle: 'Solo hamburguesa Vegetariana', price: 105, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$137 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 137, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$109', subtitle: 'Solo hamburguesa Vegetariana', price: 109, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$141 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 141, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -128,8 +128,8 @@
         { icon: 'eco', label: 'Aderezo especial' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$117', subtitle: 'Solo hamburguesa Hawaiana', price: 117, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$149 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 149, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$121', subtitle: 'Solo hamburguesa Hawaiana', price: 121, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$153 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 153, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -150,8 +150,8 @@
         { icon: 'nutrition', label: 'Piña asada' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$141', subtitle: "Solo hamburguesa Julio's Especial", price: 141, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$173 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 173, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$145', subtitle: "Solo hamburguesa Julio's Especial", price: 145, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$177 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 177, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -170,8 +170,8 @@
         { icon: 'bakery_dining', label: 'Pan artesanal' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$151', subtitle: 'Solo hamburguesa Arrachera', price: 151, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$183 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 183, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$155', subtitle: 'Solo hamburguesa Arrachera', price: 155, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$187 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 187, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -210,8 +210,28 @@
         { icon: 'restaurant', label: 'Aderezo de la casa' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$156', subtitle: 'Solo hamburguesa De Camarón', price: 156, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$188 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 188, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$161', subtitle: 'Solo hamburguesa De Camarón', price: 161, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$193 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 193, variant: 'red', defaultSelected: true },
+      ],
+    },
+    {
+      id: 'hamburguesa-pescado',
+      category: 'hamburguesas',
+      categoryLabel: 'Hamburguesas',
+      name: 'Filete de Pescado',
+      fullName: 'Hamburguesa Filete de Pescado',
+      description: 'Filete de pescado empanizado o a la plancha con queso, lechuga fresca, jitomate y aderezo especial.',
+      details: 'Especialidad del mar • Opción sin papas o con papas',
+      image: 'images/hamburguesa-camaron.jpg',
+      ingredients: [
+        { icon: 'set_meal', label: 'Filete de pescado' },
+        { icon: 'bakery_dining', label: 'Queso manchego' },
+        { icon: 'eco', label: 'Lechuga y jitomate' },
+        { icon: 'restaurant', label: 'Aderezo especial' },
+      ],
+      options: [
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$151', subtitle: 'Solo hamburguesa Filete de Pescado', price: 151, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$183 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 183, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -230,8 +250,8 @@
         { icon: 'nutrition', label: 'Lechuga y jitomate' },
       ],
       options: [
-        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$127', subtitle: 'Solo hamburguesa De Pollo', price: 127, variant: 'dark' },
-        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$159 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 159, variant: 'red', defaultSelected: true },
+        { id: 'sin-papas', label: 'Sencilla (sin papas)', shortLabel: '$131', subtitle: 'Solo hamburguesa De Pollo', price: 131, variant: 'dark' },
+        { id: 'con-papas', label: 'Combo con papas', shortLabel: '$163 c/papas', subtitle: 'Incluye porción de papas fritas crujientes', price: 163, variant: 'red', defaultSelected: true },
       ],
     },
 
@@ -252,7 +272,7 @@
         { icon: 'eco', label: 'Cebolla caramelizada' },
       ],
       options: [
-        { id: 'tradicional', label: 'Hot Dog Tradicional', shortLabel: '$57', subtitle: 'Con tocino crujiente y panela fresca', price: 57, variant: 'dark', defaultSelected: true },
+        { id: 'tradicional', label: 'Hot Dog Tradicional', shortLabel: '$59', subtitle: 'Con tocino crujiente y panela fresca', price: 59, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -271,7 +291,7 @@
         { icon: 'bakery_dining', label: 'Pan artesanal' },
       ],
       options: [
-        { id: 'vegetariano', label: 'Hot Dog Vegetariano', shortLabel: '$57', subtitle: 'Sin carne • Con panela, champiñones y piña', price: 57, variant: 'dark', defaultSelected: true },
+        { id: 'vegetariano', label: 'Hot Dog Vegetariano', shortLabel: '$59', subtitle: 'Sin carne • Con panela, champiñones y piña', price: 59, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -290,7 +310,25 @@
         { icon: 'check_circle', label: 'Sin tocino' },
       ],
       options: [
-        { id: 'pavo', label: 'Hot Dog de Pavo', shortLabel: '$57', subtitle: 'Ligero • Cocido al vapor sin tocino', price: 57, variant: 'dark', defaultSelected: true },
+        { id: 'pavo', label: 'Hot Dog de Pavo', shortLabel: '$59', subtitle: 'Ligero • Cocido al vapor sin tocino', price: 59, variant: 'dark', defaultSelected: true },
+      ],
+    },
+    {
+      id: 'hotdog-hawaiano',
+      category: 'hotdogs',
+      categoryLabel: 'Hot Dogs',
+      name: 'Hawaiano',
+      fullName: 'Hot Dog Hawaiano',
+      description: 'Salchicha con tocino, piña asada, jamón y queso gratinado.',
+      details: 'Estilo hawaiano',
+      image: 'images/hotdog-tradicional.jpg',
+      ingredients: [
+        { icon: 'fastfood', label: 'Salchicha con tocino' },
+        { icon: 'nutrition', label: 'Piña asada y jamón' },
+        { icon: 'bakery_dining', label: 'Queso gratinado' },
+      ],
+      options: [
+        { id: 'hawaiano', label: 'Hot Dog Hawaiano', shortLabel: '$61', subtitle: 'Con piña, jamón y queso gratinado', price: 61, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -328,7 +366,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Pierna', shortLabel: '$105', subtitle: 'Pan artesanal crujiente', price: 105, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Pierna', shortLabel: '$109', subtitle: 'Pan artesanal crujiente', price: 109, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -345,7 +383,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Jamón', shortLabel: '$105', subtitle: 'Pan artesanal crujiente', price: 105, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Jamón', shortLabel: '$109', subtitle: 'Pan artesanal crujiente', price: 109, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -362,7 +400,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Panela', shortLabel: '$105', subtitle: 'Pan artesanal crujiente', price: 105, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Panela', shortLabel: '$109', subtitle: 'Pan artesanal crujiente', price: 109, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -379,7 +417,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Salchicha', shortLabel: '$105', subtitle: 'Pan artesanal crujiente', price: 105, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Salchicha', shortLabel: '$109', subtitle: 'Pan artesanal crujiente', price: 109, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -396,7 +434,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Pollo', shortLabel: '$124', subtitle: 'Pan artesanal crujiente', price: 124, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Pollo', shortLabel: '$131', subtitle: 'Pan artesanal crujiente', price: 131, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -413,7 +451,24 @@
         { icon: 'eco', label: 'Aguacate y verduras' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Camarón', shortLabel: '$161', subtitle: 'Especialidad del mar', price: 161, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Camarón', shortLabel: '$153', subtitle: 'Especialidad del mar', price: 153, variant: 'dark', defaultSelected: true },
+      ],
+    },
+    {
+      id: 'torta-pescado',
+      category: 'tortas',
+      categoryLabel: 'Tortas',
+      name: 'Pescado',
+      fullName: 'Torta de Pescado',
+      description: 'Filete de pescado empanizado o a la plancha con aguacate, queso gratinado y verduras frescas.',
+      image: 'images/torta-camaron.jpg',
+      ingredients: [
+        { icon: 'set_meal', label: 'Filete de pescado' },
+        { icon: 'bakery_dining', label: 'Queso gratinado' },
+        { icon: 'eco', label: 'Aguacate y verduras' },
+      ],
+      options: [
+        { id: 'estandar', label: 'Torta de Pescado', shortLabel: '$153', subtitle: 'Especialidad de pescado', price: 153, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -430,7 +485,7 @@
         { icon: 'eco', label: 'Verduras frescas' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta Combinada', shortLabel: '$118', subtitle: 'Elige 2 ingredientes en las notas del carrito', price: 118, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta Combinada', shortLabel: '$122', subtitle: 'Elige 2 ingredientes en las notas del carrito', price: 122, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -448,7 +503,7 @@
         { icon: 'fastfood', label: 'Salchicha a la plancha' },
       ],
       options: [
-        { id: 'estandar', label: "Torta Julio's Especial", shortLabel: '$142', subtitle: 'Los 4 ingredientes clásicos de la casa', price: 142, variant: 'red', defaultSelected: true },
+        { id: 'estandar', label: "Torta Julio's Especial", shortLabel: '$146', subtitle: 'Los 4 ingredientes clásicos de la casa', price: 146, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -465,7 +520,7 @@
         { icon: 'bakery_dining', label: 'Pan artesanal' },
       ],
       options: [
-        { id: 'estandar', label: 'Torta de Arrachera', shortLabel: '$151', subtitle: 'Porción 180g a la plancha', price: 151, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Torta de Arrachera', shortLabel: '$155', subtitle: 'Porción 180g a la plancha', price: 155, variant: 'dark', defaultSelected: true },
       ],
     },
 
@@ -484,8 +539,8 @@
         { icon: 'eco', label: 'Aderezo de la casa' },
       ],
       options: [
-        { id: 'chica', label: 'Tamaño Chica', shortLabel: 'Chica $152', subtitle: 'Porción individual con 3 ingredientes', price: 152, variant: 'dark' },
-        { id: 'grande', label: 'Tamaño Grande', shortLabel: 'Grande $197', subtitle: 'Porción grande con 3 ingredientes', price: 197, variant: 'red', defaultSelected: true },
+        { id: 'chica', label: 'Tamaño Chica', shortLabel: 'Chica $157', subtitle: 'Porción individual con 3 ingredientes', price: 157, variant: 'dark' },
+        { id: 'grande', label: 'Tamaño Grande', shortLabel: 'Grande $199', subtitle: 'Porción grande con 3 ingredientes', price: 199, variant: 'red', defaultSelected: true },
       ],
     },
     {
@@ -501,8 +556,8 @@
         { icon: 'local_fire_department', label: 'Doradas y crujientes' },
       ],
       options: [
-        { id: 'chicas', label: 'Orden Chicas', shortLabel: 'Chicas $64', subtitle: 'Porción individual', price: 64, variant: 'dark' },
-        { id: 'grandes', label: 'Orden Grandes', shortLabel: 'Grandes $74', subtitle: 'Porción grande para compartir', price: 74, variant: 'red', defaultSelected: true },
+        { id: 'chicas', label: 'Orden Chicas', shortLabel: 'Chicas $67', subtitle: 'Porción individual', price: 67, variant: 'dark' },
+        { id: 'grandes', label: 'Orden Grandes', shortLabel: 'Grandes $77', subtitle: 'Porción grande para compartir', price: 77, variant: 'red', defaultSelected: true },
       ],
     },
 
@@ -520,7 +575,23 @@
         { icon: 'restaurant', label: 'Pierna sazonada' },
       ],
       options: [
-        { id: 'estandar', label: 'Orden estándar', shortLabel: '$79', subtitle: 'Tortilla de harina rellena de pierna', price: 79, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Orden estándar', shortLabel: '$82', subtitle: 'Tortilla de harina rellena de pierna', price: 82, variant: 'dark', defaultSelected: true },
+      ],
+    },
+    {
+      id: 'burrita-jamon',
+      category: 'harina',
+      categoryLabel: 'Harina',
+      name: 'Burritas de Jamón',
+      fullName: 'Burritas de Jamón',
+      description: 'Tortilla de harina rellena de jamón.',
+      image: 'images/burrita-pierna.jpg',
+      ingredients: [
+        { icon: 'tapas', label: 'Tortilla de harina' },
+        { icon: 'restaurant', label: 'Jamón' },
+      ],
+      options: [
+        { id: 'estandar', label: 'Orden estándar', shortLabel: '$78', subtitle: 'Tortilla de harina rellena de jamón', price: 78, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -536,7 +607,23 @@
         { icon: 'restaurant', label: 'Pollo jugoso' },
       ],
       options: [
-        { id: 'estandar', label: 'Orden estándar', shortLabel: '$78', subtitle: 'Tortilla de harina rellena de pollo', price: 78, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Orden estándar', shortLabel: '$81', subtitle: 'Tortilla de harina rellena de pollo', price: 81, variant: 'dark', defaultSelected: true },
+      ],
+    },
+    {
+      id: 'burrita-arrachera',
+      category: 'harina',
+      categoryLabel: 'Harina',
+      name: 'Burritas de Arrachera',
+      fullName: 'Burritas de Arrachera',
+      description: 'Tortilla de harina rellena de arrachera.',
+      image: 'images/burrita-pollo.jpg',
+      ingredients: [
+        { icon: 'tapas', label: 'Tortilla de harina' },
+        { icon: 'lunch_dining', label: 'Arrachera' },
+      ],
+      options: [
+        { id: 'estandar', label: 'Orden estándar', shortLabel: '$112', subtitle: 'Tortilla de harina rellena de arrachera', price: 112, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -552,7 +639,7 @@
         { icon: 'bakery_dining', label: 'Queso manchego' },
       ],
       options: [
-        { id: 'estandar', label: 'Individual', shortLabel: '$29', subtitle: 'Queso manchego derretido', price: 29, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Individual', shortLabel: '$31', subtitle: 'Queso manchego derretido', price: 31, variant: 'dark', defaultSelected: true },
       ],
     },
     {
@@ -568,23 +655,19 @@
         { icon: 'bakery_dining', label: 'Queso gratinado' },
       ],
       options: [
-        { id: 'estandar', label: 'Individual', shortLabel: '$84', subtitle: 'Camarón a la plancha y queso', price: 84, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Individual', shortLabel: '$87', subtitle: 'Camarón a la plancha y queso', price: 87, variant: 'dark', defaultSelected: true },
       ],
     },
     {
-      id: 'sincronizada',
+      id: 'pan-hamburguesa',
       category: 'harina',
       categoryLabel: 'Harina',
-      name: 'Sincronizada',
-      fullName: 'Sincronizada',
-      description: 'Doble tortilla con jamón y queso gratinado.',
-      image: 'images/sincronizada.jpg',
-      ingredients: [
-        { icon: 'tapas', label: 'Doble tortilla' },
-        { icon: 'restaurant', label: 'Jamón y queso' },
-      ],
+      name: 'Pan de Hamburguesa',
+      fullName: 'Pan de Hamburguesa',
+      description: 'Pan extra de hamburguesa.',
+      image: 'images/hamburguesa-sencilla.jpg',
       options: [
-        { id: 'estandar', label: 'Individual', shortLabel: '$71', subtitle: 'Doble tortilla de harina gratinada', price: 71, variant: 'dark', defaultSelected: true },
+        { id: 'estandar', label: 'Pieza', shortLabel: '$20', subtitle: 'Pan adicional', price: 20, variant: 'dark', defaultSelected: true },
       ],
     },
 
@@ -749,4 +832,3 @@
     escapeHtml,
   };
 })(window);
-
