@@ -222,7 +222,7 @@
       fullName: 'Hamburguesa Filete de Pescado',
       description: 'Filete de pescado empanizado o a la plancha con queso, lechuga fresca, jitomate y aderezo especial.',
       details: 'Especialidad del mar • Opción sin papas o con papas',
-      image: 'images/hamburguesa-camaron.jpg',
+      image: 'images/hamburguesa-pescado.jpg',
       ingredients: [
         { icon: 'set_meal', label: 'Filete de pescado' },
         { icon: 'bakery_dining', label: 'Queso manchego' },
@@ -461,7 +461,7 @@
       name: 'Pescado',
       fullName: 'Torta de Pescado',
       description: 'Filete de pescado empanizado o a la plancha con aguacate, queso gratinado y verduras frescas.',
-      image: 'images/torta-camaron.jpg',
+      image: 'images/torta-pescado.jpg',
       ingredients: [
         { icon: 'set_meal', label: 'Filete de pescado' },
         { icon: 'bakery_dining', label: 'Queso gratinado' },
